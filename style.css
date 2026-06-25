@@ -1,0 +1,4 @@
+body {
+  /*imagem + repetição + posição + tamanho*/
+  background: url("./Imagens/bolhas\ 4.png") no-repeat top center/cover;
+}
